@@ -1,0 +1,290 @@
+{
+  "meta": {
+    "title_cn": "微博与小红书性别议题中的“阴阳怪气”与极化机制研究",
+    "title_en": "",
+    "author": "待补充",
+    "advisor": "待补充",
+    "date": "2025年",
+    "abstract_zh": "本研究聚焦于2025年中国互联网性别议题讨论的范式转变，以微博与小红书两大平台为案例，探讨情感表达与算法机制如何共同驱动网络极化。研究发现，在内容审查精细化与算法分发深度介入的背景下，网民发展出以“阴阳怪气”、反讽及梗文化为核心的“加密的愤怒”话语体系。这种话语因其字面与深层语义的断裂，具备更强的传播穿透力与审查规避能力，并作为“情感通行证”强化群体认同与排斥。研究进一步揭示，平台的技术逻辑（Technological Affordances）塑造了差异化的极化路径：微博的“广场式”传播通过转发链实现情感级联与全网舆论爆破；小红书的“算法折叠”则通过兴趣推荐形成物理隔离的“平行宇宙”，导致圈层内部的自发激进化。本研究旨在剖析“阴阳怪气”等情感类型如何与算法机制“共谋”，最终导致数字空间对话机制的失效，超越了传统“回声室效应”的解释框架，为理解当代网络情感博弈与极化机制提供了新的视角。",
+    "keywords_zh": [
+      "阴阳怪气",
+      "网络极化",
+      "算法机制",
+      "情感公众",
+      "平台逻辑"
+    ],
+    "abstract_en": "This study examines the paradigm shift in gender discourse on the Chinese internet by 2025, focusing on the platforms of Weibo and Xiaohongshu. It investigates how emotional expression and algorithmic mechanisms jointly drive online polarization. The research finds that under the dual pressures of refined content moderation and deep algorithmic distribution, netizens have developed a discourse system centered on “yinyang guaiqi” (sarcasm/irony), satire, and meme culture—termed “encrypted anger.” This discourse, characterized by a disjunction between literal and deep semantics, exhibits greater communicative penetration and censorship evasion capabilities, serving as an “emotional passport” to reinforce in-group identification and out-group exclusion. Furthermore, the study reveals that platform-specific technological affordances shape divergent polarization paths: Weibo’s “plaza-style” dissemination facilitates emotional cascades and全网舆论爆破 through retweet chains, while Xiaohongshu’s “algorithmic folding” creates physically isolated “parallel universes” via interest-based recommendations, leading to spontaneous radicalization within echo chambers. This research aims to dissect how affective modes like “yinyang guaiqi” collude with algorithmic logic, ultimately contributing to the failure of dialogue mechanisms in digital spaces, moving beyond traditional explanations like the “echo chamber” effect.",
+    "keywords_en": [
+      "Yinyang Guaiqi (Sarcasm/Irony)",
+      "Online Polarization",
+      "Algorithmic Mechanism",
+      "Affective Publics",
+      "Platform Logic"
+    ]
+  },
+  "content_tree": [
+    {
+      "level": 1,
+      "title": "微博与小红书性别议题中的“阴阳怪气”与极化机制研究",
+      "content": "",
+      "subsections": [],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "情感转向与数字生存：2025年中国性别话语的宏观背景",
+      "content": "截至2025年，中国互联网的性别议题讨论已彻底告别了早期的、基于朴素正义感或单纯愤怒宣泄的阶段，转而进入了一个高度符码化、圈层化且具备防御性特征的“阵地战”时期。这种范式转移在微博与小红书这两个极具代表性的平台上表现得尤为剧烈。原有的“回声室效应”理论在解释当前复杂的极化现象时已显得捉襟见肘，因为当代网民的互动逻辑不再仅仅是观点的聚类，而是一种基于复杂修辞和算法对抗的情感博弈 1。\n在内容审查机制日益精细化与算法分发逻辑深度介入的双重压力下，中国网民发展出了一套以“阴阳怪气”（Sarcasm/Irony）、反讽及梗文化为核心的话语体系。这种被研究者称为“加密的愤怒”的情感表达方式，由于其字面意思与深层语义的断裂，展现出了比直白谩骂更强的传播穿透力，同时也更难被现有的自动化审查算法直接阻断 3。这种修辞不仅是表达不满的工具，更成为了一种“情感通行证”，帮助用户在信息洪流中精准识别同类并有效地排斥外群体 1。\n与此同时，不同社交媒体平台的技术逻辑（Technological Affordances）直接塑造了差异化的极化路径。微博作为典型的“广场式”传播媒介，依靠转发链条形成的级联效应，往往能将局部的情感火花迅速扩大的全网层面的舆论爆破；而小红书则通过基于兴趣推荐的“算法折叠”，在将相似用户聚拢的同时，也将异见者物理隔离，形成了互不看见的“平行宇宙” 1。这种差异化导致了极化形态的断裂：一边是跨圈层的大规模对冲，另一边则是圈层内部由于缺乏异质声音而产生的自发激进化 7。本研究旨在深入剖析这些情感类型如何与算法机制发生“共谋”，并最终驱动了数字空间中对话机制的失效。",
+      "subsections": [],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "理论视角的交织：情感公众、技术启示与算法逻辑的重构",
+      "content": "",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "情感公众：作为群体粘合剂的情感",
+          "content": "在2025年的传播学视野下，“情感公众”（Affective Publics）理论被重新修正，以适应中国本土的互联网生态。传统的社会认同理论强调身份的稳固性，但在极速流动的社交媒体中，情感——而非纯粹的观点或身份——成为了群体连接的核心粘合剂 2。在这种语境下，“阴阳怪气”不仅是一种语言风格，更是一种情感连接的媒介。\n这种情感公众的形成依赖于特定的“情感强度”（Arousal）。研究表明，高唤醒度的负面情绪（如嘲讽、道德义愤）在算法流中具有天然的竞争优势 6。当一个关于性别议题的热点事件爆发时，用户通过共享特定风格的反讽表达（如使用Emoji组合或特定黑话），迅速构建起一种临时性的“情感共同体”。这种共同体跨越了传统的阶层与地域，却在情感层面表现出极高的同质性与排外性。在这种动态网络中，情感的流动速度往往超越了理性辩论的可能 2。",
+          "tables": []
+        },
+        {
+          "level": 2,
+          "title": "技术启示：平台逻辑对极化的塑造",
+          "content": "技术并非中性的容器，其设计本身就蕴含了特定的行为引导。微博的“传播性启示”（Spreadability）鼓励信息的级联扩散，每一个转发节点都是一次情感的加码 1。相比之下，小红书的“可见性启示”（Visibility）则更多受制于算法对用户画像的理解。\n在微博上，极化表现为不同阵营在热门话题下的正面交锋。而在小红书上，极化则表现为“算法部落”的形成。用户可能在同一个标签下讨论完全不同的内容，却被算法精准地隔离开来。这种隔离导致了语义的异化：同一个词汇（如“普信”）在不同的部落中被赋予了截然相反的情感效价和道德含义，从而使得跨部落的沟通完全失去共同的语义基础 1。",
+          "tables": [
+            [
+              [
+                "平台属性",
+                "微博 (Weibo)",
+                "小红书 (Rednote)"
+              ],
+              [
+                "核心分发机制",
+                "转发链级联 (Retweet Cascade)",
+                "兴趣算法推荐 (Algorithmic Recommendation)"
+              ],
+              [
+                "主要社交形态",
+                "广场式围观 (Public Square)",
+                "聚合孤岛 (Aggregated Islands)"
+              ],
+              [
+                "技术启示重点",
+                "传播性 (Spreadability)",
+                "可见性 (Visibility)"
+              ],
+              [
+                "用户互动核心",
+                "回复/点赞/转发 (Three-fold)",
+                "点赞/收藏/评论 (Engagement-heavy)"
+              ],
+              [
+                "主要极化形态",
+                "跨圈层对冲 (Cross-cluster conflict)",
+                "内部激进化 (In-group polarization)"
+              ]
+            ]
+          ]
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "话语的武器化：“阴阳怪气”的修辞机制与情感计算前沿",
+      "content": "",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "语义反转与引用归谬",
+          "content": "“阴阳怪气”在2025年的性别议题中已发展出复杂的类型学特征。最基础的形式是“语义反转型”，即字面上表达赞美，实则通过语境冲突传达蔑视。例如，在评论某位具有争议性的公众人物时，使用“您真是大善人”来暗讽其在性别问题上的虚伪立场。更为高级的形式是“引用归谬型”，即模仿对方阵营的语气和话语逻辑，通过夸张化的表现来解构对方的合法性。这种模仿往往带有强烈的嘲弄色彩，旨在将对方的诉求消解为一种荒诞的行为 4。\n由于这种修辞高度依赖上下文，传统的自然语言处理模型往往难以识别。2025年，研究者开始引入“Sarcasm-R1”等基于强化学习的模型，通过对语言、语境和情感三个维度的解耦建模，来捕捉这种隐晦的敌意 4。",
+          "tables": []
+        },
+        {
+          "level": 2,
+          "title": "大语言模型在反讽检测中的表现",
+          "content": "2025年是中国大模型（LLM）的爆发年，DeepSeek-V3.2与Qwen-2.5等模型在逻辑推理与中文语义理解上展现出了卓越的性能。特别是针对社交媒体这种非结构化、充满俚语和反讽的数据，这些模型通过思维链（CoT）推理，能够识别出深层的语义冲突 11。\n这些技术工具的成熟，使得研究者能够在大规模数据集（N=50,000+）上进行实时流式监测，捕捉那些稍纵即逝的、被删除或折叠的讽刺性评论 4。这种“抗对抗式”的采集技术，通过Android云真机集群和多模态AI智能体，实现了对平台隐私协议和指纹追踪的有效规避，确保了研究样本的完整性与真实性 11。",
+          "tables": [
+            [
+              [
+                "模型名称",
+                "核心技术特征",
+                "反讽识别优势",
+                "局限性"
+              ],
+              [
+                "DeepSeek-V3.2",
+                "稀疏注意力机制 (DSA), GRPO算法",
+                "高度逻辑自洽，擅长处理长文本中的伏笔",
+                "对极短语境下的反讽召回率受限"
+              ],
+              [
+                "Qwen-2.5-72B",
+                "多语言、混合专家架构 (MoE)",
+                "对中文互联网黑话的覆盖面极广",
+                "在复杂逻辑归谬中偶尔出现幻觉"
+              ],
+              [
+                "Sarcasm-R1 (专用型)",
+                "三维奖励模型引导的强化学习",
+                "专门针对语义冲突与情感错位优化",
+                "泛化到非反讽任务时性能一般"
+              ]
+            ]
+          ]
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "平台逻辑的裂变：微博的级联扩散与小红书的部落隔离",
+      "content": "",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "微博：基于动态图神经网络的情绪预测",
+          "content": "在微博的动态交互网络中，极化的扩散遵循着特定的结构路径。通过应用动态图神经网络（DGNN），研究者发现“高反讽”节点的介入往往是传播链条发生突变的关键 7。当一个带有反讽意味的节点被高粉账号转发时，其引发的情绪回响远超直白的愤怒。这种“反讽扩散”具有更强的粘性，因为它给参与者提供了一种智力上的优越感和群体内的共鸣。\n计算得到的“情绪同配性”指标显示，在微博的性别议题中，用户倾向于转发与其已有情感烈度相匹配的内容。愤怒的用户形成了密集的、闭环的转发簇，而反讽则表现出一种奇特的“跨圈层渗透”能力。尽管反讽容易引起对立阵营的反击，但这种反击本身却意外地推高了该话题的热度，形成了一种“黑红也是红”的传播逻辑 14。",
+          "tables": []
+        },
+        {
+          "level": 2,
+          "title": "小红书：二模网络投影下的算法部落",
+          "content": "与微博的广场围攻不同，小红书的极化是“宁静而深远的”。通过构建“用户-关键词”二模网络，并将其投影为“用户共趣网络”，可以清晰地观察到互不重叠的“算法部落” 10。\n在这些部落内部，由于缺乏异质信息的干扰，语言的进化速度极快。特定的“黑话”（如拼音缩写xxn、yygq等）在部落内部迅速固化为某种身份标识 1。这种机制导致了极度严重的“语义密度”——外部观察者即便能看到这些文字，也难以理解其背后复杂的贬义含义和情感指向。这种“平行宇宙”现象使得小红书上的性别讨论呈现出一种表面和谐、实则底层逻辑彻底对立的状态 1。",
+          "tables": []
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "算法审计与气灯效应：审查环境下的表达异化与规避策略",
+      "content": "",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "算法气灯效应：一种隐蔽的心理操控",
+          "content": "2025年的研究提出，“算法气灯”（Algorithmic Gaslight）已成为社交媒体用户的普遍心理体验 16。用户由于无法预知算法的审查标准，往往感到一种莫名的不安，认为自己的观点正在被系统有目的地边缘化或消音。\n这种感觉驱使网民转向“阴阳怪气”的表达。当直白的诉求被认为是“制造对立”而面临封禁时，反讽便成为了一种安全的替代品。用户通过“每日算法审计”（Daily Algorithmic Auditing）来测试平台的底线。他们不断变换关键词（如将敏感词置换为同音字或Emoji），观察互动数据的细微变化，以此来优化自己的表达策略 16。",
+          "tables": []
+        },
+        {
+          "level": 2,
+          "title": "规避式表达与生存策略",
+          "content": "在性别议题中，这种生存策略表现为一种高度成熟的“迷彩话语体系”。\n这种话语的异化不仅是技术对抗的结果，更是用户心理状态的映射。它反映了在受限的数字空间中，情感如何通过修辞的扭曲寻找出口。然而，这种扭曲也带来了代价：对话的门槛被无限推高，公共讨论变成了特定圈层的私密游戏 1。",
+          "tables": [
+            [
+              [
+                "表达类型",
+                "实现方式",
+                "典型示例",
+                "目的"
+              ],
+              [
+                "拼音缩写 (Abbreviation)",
+                "首字母缩写",
+                "yygq, xxn, qncd",
+                "规避关键词过滤，建立圈层暗号"
+              ],
+              [
+                "同音置换 (Homophonic)",
+                "使用语义不相关的同音字",
+                "普信, 拳法, 蝈蝈",
+                "增加审查成本，利用语义模糊性"
+              ],
+              [
+                "表情包替代 (Emoji-only)",
+                "使用具有特定含义的符号",
+                "👊, 🤡, 🐸",
+                "利用图片语义，逃避文本扫描"
+              ],
+              [
+                "引用归谬 (Parody)",
+                "模仿对方语气",
+                "“您真是大善人”",
+                "通过解构逻辑表达强烈蔑视"
+              ]
+            ]
+          ]
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "极化动力学的实证模拟：基于动态图神经网络与二模网络的分析",
+      "content": "",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "动态传播过程中的结构演变",
+          "content": "应用动态图神经网络（DGNN）对微博性别争议事件（如2024-2025年的杨笠代言风波）进行模拟，可以看到情绪流动的清晰轨迹 7。初期，信息由核心节点（大V）释放，呈现出爆发式的级联扩散。随后，网络结构迅速分化为数个互不相容的情绪团块。\n在这些团块的交界处，反讽节点的活跃度最高。与直白的谩骂不同，反讽节点通常能存活更久，因为它们在视觉和语义上更具迷惑性。DGNN模型预测显示，当一个高权重的反讽节点出现时，网络整体的模块化（Modularity）程度会显著提升，这意味着群体间的边界变得更加僵硬，跨群体的交流链条极易断裂 14。",
+          "tables": []
+        },
+        {
+          "level": 2,
+          "title": "小红书的投影网络分析",
+          "content": "对小红书相关数据的二模网络投影显示，用户的聚合逻辑高度依赖于“共趣” 10。\n$$Modularity = \\frac{1}{2m} \\sum_{ij} [A_{ij} - \\frac{k_i k_j}{2m}] \\delta(c_i, c_j)$$\n其中，$A_{ij}$ 为节点间连接权重，$k_i, k_j$ 为节点的度，$\\delta(c_i, c_j)$ 用于判断节点是否属于同一社区。计算结果显示，小红书上性别议题的模块化系数远高于一般生活类议题。这种高模块化程度验证了“聚合孤岛”假说：用户不仅在地理和兴趣上聚集，在情感定义和语言体系上也呈现出极高的闭合性。这种结构特征使得外部的理性和解努力在这些“算法部落”面前几乎毫无作用 8。",
+          "tables": []
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "案例深描：杨笠事件中的情感弥散与框架对冲",
+      "content": "",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "2024-2025 杨笠与京东合作风波",
+          "content": "杨笠代言京东引发的舆论海啸，是观察2025年性别极化机制的绝佳案例。基于多模态数据的分析显示，该事件的扩散并非线性的，而是表现为一种“情感突发性级联” 6。\n在事件初期，男性用户群体表现出强烈的“惊讶”和“被背叛感”，这种情绪在微博上迅速转化为针对京东品牌的“阴阳怪气”攻势。用户通过模仿京东的公关语气，嘲讽其对男性消费者的不屑。这种讽刺比简单的抵制呼吁更具杀伤力，因为它直接击中了品牌形象的脆弱点。与此同时，在小红书上，女性用户群体则建立了另一套支持性的框架，通过分享杨笠的讽刺段子，将其塑造为“抗争父权”的象征 6。",
+          "tables": []
+        },
+        {
+          "level": 2,
+          "title": "“不完美受害者”框架的重塑",
+          "content": "在该事件的后期讨论中，“不完美受害者”这一概念被反复提及并重新框架化 18。双方阵营都在利用这一框架进行话语博弈。反对者认为杨笠是“挑动对立的获利者”，利用社会偏见来获取商业利益；而支持者则认为她是在一个男权语境下被围攻的受害者。\n这种框架的彻底对冲，再次印证了在高度极化的网络环境中，同一个事实（合作协议、代言广告）会被不同阵营的人通过完全相反的情感滤镜进行解读。 visibility（可见度）在此并不保证 validation（认可），反而成为了引发更大规模争议的温床 18。",
+          "tables": [
+            [
+              [
+                "争议焦点",
+                "男性阵营视角 (反讽/防御)",
+                "女性阵营视角 (赋能/解构)"
+              ],
+              [
+                "代言行为",
+                "视其为对忠实男用户的背叛",
+                "视其为女性商业价值的体现"
+              ],
+              [
+                "语言风格",
+                "认为“普通且自信”是群体歧视",
+                "认为这是对性别压权的艺术反讽"
+              ],
+              [
+                "品牌反馈",
+                "嘲讽品牌的“政治正确”尝试",
+                "谴责品牌在压力下的迅速切割"
+              ],
+              [
+                "受害者定义",
+                "男性消费者是权益受损者",
+                "职业女性是舆论暴力的受害者"
+              ]
+            ]
+          ]
+        }
+      ],
+      "tables": []
+    },
+    {
+      "level": 1,
+      "title": "结论与展望：后真相时代公共空间的重建",
+      "content": "通过对2025年社交媒体性别议题的深度剖析，可以得出一个严峻的结论：极化已不再是局部的、暂时的现象，而是由算法逻辑、审查机制与情感演化共同编织而成的系统性结构。在这种结构中，“阴阳怪气”作为一种生存策略和攻击武器，虽然在短期内为用户提供了表达空间，但在长远来看却摧毁了公共讨论的基础。\n极化不仅来自愤怒，更来自嘲讽带来的对话阻断。这种基于修辞的“反讽极化模型”挑战了传统的传播学假设。当一个社会的话语体系变得高度加密和符码化时，理性的公共协商便失去了其运作的语言基础。\n未来的研究与治理需要超越单纯的内容过滤，转而关注算法的可见性逻辑和技术启示对情感的诱导作用。平台应当反思其在“算法气灯效应”中的角色，通过增加算法的透明度，以及设计更有利于跨圈层建设性交流的技术机制，来缓解当前的撕裂。在后真相时代，重建数字空间的共识，需要的不仅是更先进的AI识别技术（如DeepSeek-V3.2等逻辑推理工具），更需要一种回归诚实、直接且具备同理心的沟通逻辑。\n$$Policy \\rightarrow Transparency + Affective Diversity - Algorithmic Filtering$$\n唯有如此，互联网才可能重新成为一个真正的公共讨论空间，而非一个被算法割裂的、充满阴影和嘲弄的斗兽场。\n(PDF) Creative digital resistance on China's Virtual Wailing Wall, 访问时间为 十二月 19, 2025， https://www.researchgate.net/publication/398079184_Creative_digital_resistance_on_China's_Virtual_Wailing_Wall\nOnline Collaborative Documents as Media Logic: The Mediatization of Risk Response in the Post-pandemic Era - Frontiers, 访问时间为 十二月 19, 2025， https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.892569/full\nSocial media as a counter-public sphere? Chinese feminist activism ..., 访问时间为 十二月 19, 2025， https://www.researchgate.net/publication/395800812_Social_media_as_a_counter-public_sphere_Chinese_feminist_activism_empowered_by_hashtags\nSarcasm-R1: Enhancing Sarcasm Detection ... - ACL Anthology, 访问时间为 十二月 19, 2025， https://aclanthology.org/2025.findings-emnlp.570.pdf\nSarcasm Detection in Social Media: Techniques, Models, and Future Directions - Atlantis Press, 访问时间为 十二月 19, 2025， https://www.atlantis-press.com/article/126015292.pdf\nReport Information - online donation form, 访问时间为 十二月 19, 2025， https://higherlogicdownload.s3.amazonaws.com/AEJMC/75e1f437-036f-473d-bf5c-8129413b5d75/UploadedImages/2025_Accepted_Conference_Paper_Submissions.xlsx\nRumor Detection in Social Media Based on Multi-Hop Graphs and Differential Time Series, 访问时间为 十二月 19, 2025， https://www.mdpi.com/2227-7390/11/16/3461\nSaturday, August 9, 2025 - online donation form, 访问时间为 十二月 19, 2025， https://higherlogicdownload.s3.amazonaws.com/AEJMC/75e1f437-036f-473d-bf5c-8129413b5d75/UploadedImages/25ProgramCopySaturday_update061125.pdf\nA Multimodal Chinese Dataset for Cross-lingual Sarcasm Detection - ISCA Archive, 访问时间为 十二月 19, 2025， https://www.isca-archive.org/interspeech_2025/gao25f_interspeech.pdf\nWWW '25: Proceedings of the ACM on Web Conference 2025, 访问时间为 十二月 19, 2025， https://www.sigweb.org/toc/www25a.html\nDeepSeek V3.2 & 3.2-Speciale: GPT5-High Open Weights, Context Management, Plans forCompute Scaling | AINews - Smol AI News, 访问时间为 十二月 19, 2025， https://news.smol.ai/issues/25-12-01-deepseek-32/\ndeepseek-ai/DeepSeek-R1 - Hugging Face, 访问时间为 十二月 19, 2025， https://huggingface.co/deepseek-ai/DeepSeek-R1\nDeepSeek AI, 访问时间为 十二月 19, 2025， https://aigc.idigital.com.cn/djyanbao/%E3%80%90DeepSeek%20AI%E3%80%91%E4%BC%81%E4%B8%9A%E7%BA%A7%E5%AE%9E%E6%96%BD%E5%85%A8%E9%9D%A2%E6%8C%87%E5%8D%97-2025-06-02.pdf\nDynamic Graph Neural Network for Fake News Detection | Request PDF - ResearchGate, 访问时间为 十二月 19, 2025， https://www.researchgate.net/publication/362084698_Dynamic_Graph_Neural_Network_for_Fake_News_Detection\nSpatio-Temporal Graph Learning for Epidemic Prediction | Request PDF - ResearchGate, 访问时间为 十二月 19, 2025， https://www.researchgate.net/publication/367099043_Spatio-Temporal_Graph_Learning_for_Epidemic_Prediction\nHuman Communication and Technology Division, 访问时间为 十二月 19, 2025， https://www.natcom.org/nca-awards/human-communication-and-technology-division/\nWednesday, August 6, 2025 - online donation form, 访问时间为 十二月 19, 2025， https://higherlogicdownload.s3.amazonaws.com/AEJMC/75e1f437-036f-473d-bf5c-8129413b5d75/UploadedImages/25ProgramCopyWedtoSun_update062325.pdf\nFraming the Imperfect Victim: Gender, Voice, and Visibility in China's Media Discourse - American Journal of Student Research, 访问时间为 十二月 19, 2025， https://ajosr.org/wp-content/uploads/journal/published_paper/volume-3/issue-4/ajsr2025_ihUL4bCE.pdf\n(PDF) UNDERSTANDING FRAMING THEORY - ResearchGate, 访问时间为 十二月 19, 2025， https://www.researchgate.net/publication/317841096_UNDERSTANDING_FRAMING_THEORY",
+      "subsections": [],
+      "tables": []
+    }
+  ],
+  "references": []
+}
